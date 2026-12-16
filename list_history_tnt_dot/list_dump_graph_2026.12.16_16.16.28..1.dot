@@ -1,0 +1,43 @@
+digraph "Arhip 2026.12.16_16.16.28."
+{
+   splines = ortho;
+   nodesep = 0.6;
+   ranksep = 1.0;
+   rankdir = LR;
+   node [shape = Mrecord; style = filled;];
+   edge [color = "#071fa7"];
+
+   V0 [label = "index: 0 | elem: 0 | {prev: 1 | next: 4}"; fillcolor = "#de83f3"; color = "#670785"];
+   ZERO [label = "ZERO"];
+   { rank = same; ZERO; V0; }
+       ZERO -> V0 [dir = both; color = "#73086e"];
+   "V0" [label = "index: 0 | elem: 0 | {prev: 1 | next: 4}";fillcolor = "#626356"; color = "#585114"];
+   "V1" [label = "index: 1 | elem: 10 | {prev: 2 | next: 0}";fillcolor = "#ccd39f"; color = "#585114"];
+   TAIL [label = "TAIL"];
+   { rank = same; TAIL; "V1"; }
+       TAIL -> "V1" [dir = both; color = "#73086e"];
+   "V2" [label = "index: 2 | elem: 49 | {prev: 3 | next: 1}";fillcolor = "#ccd39f"; color = "#585114"];
+   "V3" [label = "index: 3 | elem: 40 | {prev: 4 | next: 2}";fillcolor = "#ccd39f"; color = "#585114"];
+   "V4" [label = "index: 4 | elem: 30 | {prev: 0 | next: 3}";fillcolor = "#ccd39f"; color = "#585114"];
+   HEAD [label = "HEAD"];
+   { rank = same; HEAD; "V4"; }
+       HEAD -> "V4" [dir = both; color = "#73086e"];
+   "V5" [label = "index: 5 | elem: 9442052 | {prev: -1 | next: 6}";fillcolor = "#56ac6c"; color = "#1a693b"];
+   FREE [label = "FREE"];
+   { rank = same; FREE; "V5"; }
+       FREE -> "V5" [dir = both; color = "#73086e"];
+   "V6" [label = "index: 6 | elem: 9442052 | {prev: -1 | next: 0}";fillcolor = "#56ac6c"; color = "#1a693b"];
+
+   "V0" -> "V1" [style = invis];
+   "V1" -> "V2" [style = invis];
+   "V2" -> "V3" [style = invis];
+   "V3" -> "V4" [style = invis];
+   "V4" -> "V5" [style = invis];
+   "V5" -> "V6" [style = invis];
+   "V0" -> "V4" [dir = both; constraint = false; color = "#2b0e81"];
+   "V1" -> "V0" [dir = both; constraint = false; color = "#2b0e81"];
+   "V2" -> "V1" [dir = both; constraint = false; color = "#2b0e81"];
+   "V3" -> "V2" [dir = both; constraint = false; color = "#2b0e81"];
+   "V4" -> "V3" [dir = both; constraint = false; color = "#2b0e81"];
+   "V5" -> "V6" [dir = both; constraint = false; color = "#2b0e81"];
+}

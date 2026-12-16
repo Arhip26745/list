@@ -1,0 +1,37 @@
+digraph {
+  rankdir = LR;
+  node [shape = Mrecord; style = filled;];
+  edge [color = "#0897b0";];
+
+  V0 [label = "index: 0 | value: 0 | {prev: 0 | next: 0}"; fillcolor = "#C0FFC0"; color = "#008000";];
+  ZERO [label = "ZERO"];
+  { rank = same; ZERO; V0; }
+  V1 [label = "index: 1 | value: 10 | {prev: 6 | next: 2}"; fillcolor = "#C0FFC0"; color = "#008000";];
+  V2 [label = "index: 2 | value: 20 | {prev: 1 | next: 0}"; fillcolor = "#C0FFC0"; color = "#008000";];
+  HEAD [label = "HEAD"];
+  { rank = same; HEAD; V2; }
+  V3 [label = "index: 3 | value: 10 | {prev: 0 | next: 5}"; fillcolor = "#C0FFC0"; color = "#008000";];
+  TAIL [label = "TAIL"];
+  { rank = same; TAIL; V3; }
+  V4 [label = "index: 4 | value: 0 | {prev: -1 | next: -1}"; fillcolor = "#C0FFC0"; color = "#008000";];
+  V5 [label = "index: 5 | value: 22120 | {prev: 3 | next: 6}"; fillcolor = "#C0FFC0"; color = "#008000";];
+  V6 [label = "index: 6 | value: 222 | {prev: 5 | next: 1}"; fillcolor = "#C0FFC0"; color = "#008000";];
+  V7 [label = "index: 7 | value: 0 | {prev: -1 | next: -1}"; fillcolor = "#C0FFC0"; color = "#008000";];
+
+  V0 -> V1 [style=invis];
+  V1 -> V2 [style=invis];
+  V2 -> V3 [style=invis];
+  V3 -> V4 [style=invis];
+  V4 -> V5 [style=invis];
+  V5 -> V6 [style=invis];
+  V6 -> V7 [style=invis];
+  V1 -> V2 [dir=both; constraint=false];
+  V3 -> V5 [dir=both; constraint=false];
+  V5 -> V6 [dir=both; constraint=false];
+  V6 -> V1 [dir=both; constraint=false];
+}
+
+
+
+
+
